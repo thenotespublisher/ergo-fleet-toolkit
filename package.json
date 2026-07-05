@@ -1,0 +1,23 @@
+{
+  "name": "fleet-sdk-examples",
+  "version": "1.0.0",
+  "description": "Working Fleet SDK examples for Ergo Platform",
+  "scripts": {
+    "01": "ts-node 01-multi-recipient/index.ts",
+    "02": "ts-node 02-token-transfer/index.ts",
+    "03": "ts-node 03-contract-interaction/index.ts",
+    "04": "ts-node 04-offline-signing/index.ts"
+  },
+  "dependencies": {
+    "@fleet-sdk/compiler": "^0.12.0",
+    "@fleet-sdk/core": "0.12.0",
+    "@fleet-sdk/mock-chain": "0.12.0",
+    "@fleet-sdk/wallet": "0.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "license": "MIT"
+}
